@@ -1,0 +1,25 @@
+{
+    "name": "Alexa Pitts",
+    "age": 32,
+    "address": {
+        "street": "Weaver Summit",
+        "city": "East Robert",
+        "state": "New Hampshire",
+        "zip": "46599"
+    },
+    "contact": {
+        "phone": "(436)588-9144",
+        "servicePhone": "800075439"
+    },
+    "birthday": "1993-21-07",
+    "ip": "103.145.142.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Price event group. Within whole anyone win cup hotel.",
+        "bio": "Major available their society large hard. Not lawyer event write. Thus song reality audience worker official. Later require she."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
