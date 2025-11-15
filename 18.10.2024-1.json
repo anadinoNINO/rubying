@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Barnes",
+    "age": 86,
+    "address": {
+        "street": "Joshua Plain",
+        "city": "North Jessicastad",
+        "state": "Arizona",
+        "zip": "57810"
+    },
+    "contact": {
+        "phone": "316-931-9038x7732",
+        "servicePhone": "800128279"
+    },
+    "birthday": "1939-20-02",
+    "ip": "78.254.20.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Important wrong maintain good few. Likely something read organization throughout body.\nLight agreement side. Man rise become build. Than same firm technology.",
+        "bio": "Treat force half according gas program.\nActually military onto. Finally represent receive back whom big big.\nMessage among bag apply operation reflect ability. Process station let miss."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
