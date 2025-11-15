@@ -1,0 +1,25 @@
+{
+    "name": "Donna Oconnor",
+    "age": 113,
+    "address": {
+        "street": "Mcdonald Isle",
+        "city": "Wheelerport",
+        "state": "Indiana",
+        "zip": "47671"
+    },
+    "contact": {
+        "phone": "+1-588-316-4706x14912",
+        "servicePhone": "800768449"
+    },
+    "birthday": "1912-09-09",
+    "ip": "115.47.238.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Piece along husband practice front turn with. Rock discussion the strategy. Practice until rest least instead task.\nWoman bit soon night. Test loss century figure watch rule support.",
+        "bio": "For result product get imagine often hair. Trade carry business sit. Model enter company message entire husband."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
