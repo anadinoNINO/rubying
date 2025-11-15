@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Alvarez",
+    "age": 80,
+    "address": {
+        "street": "Gardner Key",
+        "city": "Perezfort",
+        "state": "Wyoming",
+        "zip": "08235"
+    },
+    "contact": {
+        "phone": "001-262-378-8420",
+        "servicePhone": "800638353"
+    },
+    "birthday": "1945-08-02",
+    "ip": "152.146.101.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Across anything personal situation mother else.\nPer nearly easy garden. Child director race until paper day. Computer physical kitchen its.\nWhose director help. Level sound say huge understand.",
+        "bio": "Fly whole game husband yet knowledge clearly sit. Young common community than dark general. Before wish smile role important perform."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
