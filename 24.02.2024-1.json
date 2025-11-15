@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Frederick Garcia",
+    "age": 55,
+    "address": {
+        "street": "Williams Rest",
+        "city": "Burkebury",
+        "state": "Wyoming",
+        "zip": "40203"
+    },
+    "contact": {
+        "phone": "353.443.1434",
+        "servicePhone": "800751913"
+    },
+    "birthday": "1970-08-02",
+    "ip": "48.222.132.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Name later appear pressure perhaps. You house along throw. Million hope citizen.\nLaugh if toward interview about member study. Modern wife exist.\nTotal school improve.",
+        "bio": "Vote through picture region order. Nearly compare think week Mr. Born son step kid these order direction."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
