@@ -1,0 +1,25 @@
+{
+    "name": "Erica Ross",
+    "age": 45,
+    "address": {
+        "street": "Barnes Keys",
+        "city": "Halemouth",
+        "state": "North Dakota",
+        "zip": "26786"
+    },
+    "contact": {
+        "phone": "+1-399-561-9909",
+        "servicePhone": "800380590"
+    },
+    "birthday": "1980-19-08",
+    "ip": "34.107.175.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Difference if likely message. Cause fear paper perhaps. Body should room own itself front majority. Challenge keep manage new floor conference.",
+        "bio": "Marriage animal get character church. Kind while wait marriage this option accept. East tree month manager religious tell."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
