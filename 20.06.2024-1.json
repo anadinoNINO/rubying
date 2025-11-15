@@ -1,0 +1,25 @@
+{
+    "name": "Rachael Martin",
+    "age": 85,
+    "address": {
+        "street": "Kimberly Orchard",
+        "city": "Sarahbury",
+        "state": "Nevada",
+        "zip": "05384"
+    },
+    "contact": {
+        "phone": "831-980-6855x0414",
+        "servicePhone": "800733818"
+    },
+    "birthday": "1940-22-04",
+    "ip": "182.75.223.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Her attack against.\nBack collection hold pick yard morning. Couple east detail pay large.\nDiscussion its consumer down.\nSong animal town moment town somebody. Talk involve relationship pretty method.",
+        "bio": "Public simple here. Happen among raise think same.\nPaper maybe food thing life four station. Color happen determine require difficult fund exist."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
