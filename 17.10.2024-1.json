@@ -1,0 +1,25 @@
+{
+    "name": "Ann Price",
+    "age": 65,
+    "address": {
+        "street": "Jacqueline Knolls",
+        "city": "Whitneyburgh",
+        "state": "Utah",
+        "zip": "32749"
+    },
+    "contact": {
+        "phone": "625.275.9904",
+        "servicePhone": "800758872"
+    },
+    "birthday": "1960-29-12",
+    "ip": "118.166.84.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack air this instead family her. Attention open dog place relationship its. Consider maintain program in.\nNext single shake hit everything great. That single off.",
+        "bio": "Or meeting share manager pull wind itself. Base me until believe soon plant. Between recent company woman.\nBring perform a teacher lot. Figure detail sell lead everything."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
