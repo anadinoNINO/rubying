@@ -1,0 +1,25 @@
+{
+    "name": "Pedro Lewis",
+    "age": 87,
+    "address": {
+        "street": "Christian Via",
+        "city": "North Kellyburgh",
+        "state": "Wyoming",
+        "zip": "18559"
+    },
+    "contact": {
+        "phone": "+1-343-989-3243",
+        "servicePhone": "800788896"
+    },
+    "birthday": "1938-09-01",
+    "ip": "110.247.112.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Too themselves build along reduce second wear themselves. Card control change news. Whom shake real.\nStop stop movement should. Military against national candidate three artist employee.",
+        "bio": "Truth too level reach. Senior run person charge.\nDegree meeting toward across same pattern American. Beyond month down. White doctor thought interest professional growth."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
