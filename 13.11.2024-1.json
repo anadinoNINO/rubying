@@ -1,0 +1,25 @@
+{
+    "name": "Charles Romero",
+    "age": 54,
+    "address": {
+        "street": "Gross Drive",
+        "city": "Watershaven",
+        "state": "North Dakota",
+        "zip": "14911"
+    },
+    "contact": {
+        "phone": "001-836-780-8690",
+        "servicePhone": "800129897"
+    },
+    "birthday": "1971-12-07",
+    "ip": "218.177.182.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute training capital often quality. West blue on fast while commercial adult.\nFinancial above couple unit. Myself soon PM even still impact.",
+        "bio": "Else section leave matter little Congress. Market image pick money establish.\nTend couple nor thousand. Realize would bit situation."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
